@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)file:///C:/Users/CBT/Documents/2650040_1/task04_form.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AICT Lab Registration</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef3f9;
+            margin: 0;
+            padding: 30px 15px;
+            color: #263445;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .header {
+            background: #174a7e;
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            margin-top: 0;
+        }
+
+        .header p {
+            line-height: 1.7;
+        }
+
+        .form-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000015;
+        }
+
+        h2 {
+            color: #174a7e;
+            border-bottom: 2px solid #e0e8f1;
+            padding-bottom: 12px;
+        }
+
+        fieldset {
+            border: 1px solid #cbd8e6;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            color: #174a7e;
+            font-weight: bold;
+            padding: 0 10px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: 600;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #bdcbd9;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #287ac1;
+            box-shadow: 0 0 5px #287ac155;
+        }
+
+        .gender label,
+        .agree label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 11px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            color: white;
+            background: #174a7e;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background: #287ac1;
+        }
+
+        .clear {
+            background: #dc3545;
+        }
+
+        .clear:hover {
+            background: #b52a37;
+        }
+
+        .save {
+            background: #198754;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #667788;
+        }
+
+        @media(max-width: 500px) {
+            .form-card {
+                padding: 15px;
+            }
+
+            .buttons button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>My First Web Page</h1>
+        <h2 style="color:white;border:none;">About Me</h2>
+        <p>
+            My name is <b>Your Name</b>. I am a student at
+            Air University, Bahu Campus, Shorkot Cantt.
+            I am learning <i>HTML</i> in the AICT Lab.
+        </p>
+        <p title="Welcome to my webpage!">
+            Move your mouse over this paragraph to see the tooltip.
+        </p>
+    </div>
+
+    <div class="form-card">
+
+        <h2>AICT Lab Registration Form</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Registration Submitted!');">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <div class="form-group">
+                    <label>Full Name:</label>
+                    <input type="text" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label>Password (dummy only):</label>
+                    <input type="password" placeholder="Enter password">
+                </div>
+
+                <div class="form-group gender">
+                    <label>Gender:</label>
+                    <label><input type="radio" name="gender"> Male</label>
+                    <label><input type="radio" name="gender"> Female</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <div class="form-group">
+                    <label>Institute:</label>
+                    <input type="text" value="Air University, Bahu Campus, Shorkot Cantt">
+                </div>
+
+                <div class="form-group">
+                    <label>Student ID:</label>
+                    <input type="text" value="Assigned later" disabled="">
+                </div>
+
+                <div class="form-group">
+                    <label>Course:</label>
+                    <select>
+                        <option>HTML</option>
+                        <option>CSS</option>
+                        <option>JavaScript</option>
+                        <option>Python</option>
+                    </select>
+                </div>
+
+                <div class="form-group agree">
+                    <label>
+                        <input type="checkbox">
+                        I agree to the AICT Lab rules
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label>Comments:</label>
+                    <textarea rows="4" placeholder="Write your comments here..."></textarea>
+                </div>
+            </fieldset>
+
+            <div class="form-group">
+                <label>Referred by:</label>
+                <input type="text" placeholder="Enter referral name">
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Register</button>
+                <button type="button" onclick="window.open(location.href, '_blank')">
+                    Preview in New Tab
+                </button>
+                <button type="button" class="save" onclick="alert('Draft Saved!')">
+                    Save Draft
+                </button>
+                <button type="reset" class="clear">
+                    Clear Form
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 AICT Lab | Air University</p>
+    </div>
+
+</div>
+
+
+
+</body></html>

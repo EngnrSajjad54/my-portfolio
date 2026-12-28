@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)file:///C:/Users/CBT/Documents/2650040_1/task03_tables_lists.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page | Task 3</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f1f5fc;
+            color: #26334a;
+            line-height: 1.7;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* Header */
+
+        header {
+            background: linear-gradient(135deg, #142d5e, #526ee8);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 18px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 20px #344d8b30;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #e3eaff;
+        }
+
+        /* Cards */
+
+        .card {
+            background: white;
+            padding: 28px;
+            margin-bottom: 22px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px #243c6510;
+            border: 1px solid #e5eaf3;
+        }
+
+        h2 {
+            color: #234a9b;
+            font-size: 23px;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #e5ebf8;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #526ee8;
+            margin: 15px 0 8px;
+        }
+
+        /* About Me */
+
+        .about-text {
+            font-size: 16px;
+            color: #536176;
+        }
+
+        .highlight {
+            color: #365ed5;
+            font-weight: bold;
+        }
+
+        /* Table */
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        caption {
+            font-size: 18px;
+            font-weight: bold;
+            color: #263e75;
+            padding: 15px;
+        }
+
+        th {
+            background: #3157b7;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            padding: 13px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f0f4ff;
+        }
+
+        tbody tr:hover {
+            background: #e2eaff;
+            transition: 0.3s;
+        }
+
+        /* Lists */
+
+        ul, ol {
+            padding-left: 28px;
+        }
+
+        li {
+            padding: 5px;
+            color: #536176;
+        }
+
+        li::marker {
+            color: #526ee8;
+            font-weight: bold;
+        }
+
+        ul ul {
+            margin-top: 5px;
+        }
+
+        /* Description List */
+
+        dl {
+            display: grid;
+            gap: 12px;
+        }
+
+        dt {
+            font-weight: bold;
+            color: #3157b7;
+        }
+
+        dd {
+            background: #f1f5ff;
+            padding: 10px 15px;
+            border-left: 4px solid #526ee8;
+            border-radius: 5px;
+            margin-bottom: 5px;
+            color: #536176;
+        }
+
+        /* Link */
+
+        a {
+            display: inline-block;
+            color: white;
+            background: #3157b7;
+            text-decoration: none;
+            padding: 10px 22px;
+            border-radius: 7px;
+            margin-top: 12px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #192f70;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+
+        footer {
+            background: #192f5c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 25px;
+        }
+
+        footer p {
+            color: #dce5ff;
+        }
+
+        /* Responsive */
+
+        @media(max-width: 600px) {
+            body {
+                padding: 15px 10px;
+            }
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            .card {
+                padding: 18px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            th, td {
+                padding: 10px 7px;
+                font-size: 13px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+        <h1>My First Web Page</h1>
+        <p>Welcome to My HTML Practical Website</p>
+        <p>Air University | Bahu Campus | Shorkot Cantt</p>
+    </header>
+
+    <!-- About Me -->
+
+    <section class="card">
+
+        <h2>About Me</h2>
+
+        <p class="about-text">
+            My name is <strong class="highlight">Your Name</strong>.
+            I am a student at Air University,
+            Bahu Campus, Shorkot Cantt.
+            I am learning <em>HTML</em> in the AICT Lab.
+        </p>
+
+        <p title="This is a title attribute">
+            Move your mouse over this paragraph
+            to see the tooltip.
+        </p>
+
+        <p>
+            This sentence is split
+            <br>
+            into two lines using a line break.
+        </p>
+
+    </section>
+
+    <!-- Timetable -->
+
+    <section class="card">
+
+        <h2>My Class Timetable</h2>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <caption>Weekly Class Timetable</caption>
+
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Subject</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Monday</td>
+                        <td>HTML</td>
+                        <td>09:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Computer</td>
+                        <td>10:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>English</td>
+                        <td>11:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>Thursday</td>
+                        <td>Programming</td>
+                        <td>12:00 PM</td>
+                    </tr>
+
+                    <tr>
+                        <td>Friday</td>
+                        <td>Mathematics</td>
+                        <td>01:00 PM</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="3">
+                            Weekend - No Classes
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- Favourite Subjects -->
+
+    <section class="card">
+
+        <h2>My Favourite Subjects</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>Computer Science</li>
+            <li>Mathematics</li>
+        </ul>
+
+    </section>
+
+    <!-- Learning Goals -->
+
+    <section class="card">
+
+        <h2>My Learning Goals</h2>
+
+        <ol>
+            <li>Learn HTML</li>
+            <li>Learn CSS</li>
+
+            <li>
+                Learn Programming
+
+                <ul>
+                    <li>C++</li>
+                    <li>Python</li>
+                    <li>JavaScript</li>
+                </ul>
+
+            </li>
+
+            <li>Create a Website</li>
+        </ol>
+
+    </section>
+
+    <!-- Ordered List Type A -->
+
+    <section class="card">
+
+        <h2>Ordered List with Type A</h2>
+
+        <ol type="A">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+    </section>
+
+    <!-- Description List -->
+
+    <section class="card">
+
+        <h2>Description List</h2>
+
+        <dl>
+
+            <div>
+                <dt>HTML</dt>
+                <dd>HTML is used to create web pages.</dd>
+            </div>
+
+            <div>
+                <dt>CSS</dt>
+                <dd>CSS is used to style web pages.</dd>
+            </div>
+
+            <div>
+                <dt>JavaScript</dt>
+                <dd>JavaScript is used to make web pages interactive.</dd>
+            </div>
+
+        </dl>
+
+    </section>
+
+    <!-- Useful Link -->
+
+    <section class="card">
+
+        <h2>Useful Link</h2>
+
+        <p>
+            Visit W3Schools to learn more about HTML.
+        </p>
+
+        <a href="https://www.w3schools.com/" target="_blank">
+            Visit W3Schools →
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 My First Web Page</p>
+        <p>AICT Lab | Air University</p>
+    </footer>
+
+</div>
+
+
+
+</body></html>
